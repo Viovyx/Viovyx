@@ -2,10 +2,6 @@
   <img src="https://count.getloli.com/@:viovyx?theme=3d-num&padding=10&offset=1&scale=0.5&align=center&pixelated=1&darkmode=auto" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=70&section=header&reversal=false&text=Hay,%20I'm%20Viovyx&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=90&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&color=9745f5"  />
-</div>
-
 ###
 
 <div align="center">
@@ -36,14 +32,12 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="40" alt="linux logo"  />
 </div>
 
-###
+---
 
 <div align="center">
   <img src="https://github-readme-stats.profile-readme-generator.com/api?username=viovyx&hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=true&order=1&custom_title=Overall%20Statistics" height="200" alt="stats graph"  />
   <img src="https://github-readme-stats.profile-readme-generator.com/api/top-langs?username=viovyx&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=github_dark&hide_border=true&order=2" height="200" alt="languages graph"  />
 </div>
-
----
 
 <div align="center">
   <img src="https://github-readme-activity-graph.profile-readme-generator.com/graph?username=viovyx&radius=16&theme=github-dark&area=true&order=5&custom_title=Contribution%20History&hide_border=true&color=9244AB&line=9745f5&point=9745f5&area_color=cd47ff&title_color=58a6ff&hide_title=true" height="300" alt="activity-graph graph"  />
